@@ -1,0 +1,17 @@
+# ForgeOps repository (don't push the cloned repo)
+forgeops/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
